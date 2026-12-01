@@ -1,0 +1,16 @@
+{
+  "_note": "Example of the JSON structure the app asks Gemini for. It is documentation only and is never loaded by the app.",
+  "title": "Python Fundamentals in 3 Days",
+  "summary": "A short beginner plan covering the core building blocks of Python.",
+  "days": [
+    {"day": 1, "topic": "Variables and data types", "objectives": ["Create variables", "Use int, float, str and bool"],
+     "estimated_minutes": 45, "practice_activities": ["Write a script that stores and prints your details"],
+     "resources": ["Official Python tutorial: an informal introduction"]},
+    {"day": 2, "topic": "Conditions and loops", "objectives": ["Write if/elif/else", "Use for and while loops"],
+     "estimated_minutes": 45, "practice_activities": ["Print a multiplication table", "FizzBuzz"],
+     "resources": ["Search: python for loop examples"]},
+    {"day": 3, "topic": "Revision and final quiz", "objectives": ["Review weak areas", "Take a mixed quiz"],
+     "estimated_minutes": 40, "practice_activities": ["Redo the exercises you found hardest"],
+     "resources": ["Your own notes and quiz explanations"]}
+  ]
+}
